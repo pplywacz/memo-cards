@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <!-- iPhone Home Screen app settings -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Memo Cards">
+    <meta name="theme-color" content="#4f46e5">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <title>Szlifuj swój angielski — Memo Cards</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind Dark Mode & Font Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom 3D Card Flip Perspective & Transitions */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        .card-transition {
+            transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        /* iPhone app mode: respect notch / Dynamic Island / home bar */
+        header {
+            padding-top: env(safe-area-inset-top);
+        }
+        body {
+            padding-bottom: env(safe-area-inset-bottom);
+            padding-left: env(safe-area-inset-left);
+            padding-right: env(safe-area-inset-right);
+            -webkit-tap-highlight-color: transparent;
+            overscroll-behavior-y: none;
+        }
+        #toast-container {
+            bottom: calc(1.25rem + env(safe-area-inset-bottom));
+        }
+        #browse-modal {
+            padding-top: calc(1rem + env(safe-area-inset-top));
+            padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+        }
+        /* Faster taps (no double-tap zoom delay) and no long-press menu on the card */
+        button, #flashcard, .filter-btn {
+            touch-action: manipulation;
+        }
+        #flashcard {
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+        }
+        /* Stop iOS from zooming in when typing in the search / add-card fields */
+        @media (max-width: 640px) {
+            input, select, textarea {
+                font-size: 16px !important;
+            }
+        }
+        /* Subtle Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(156, 163, 175, 0.5);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(107, 114, 128, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-300 selection:bg-indigo-500 selection:text-white">
+
+    <!-- Toast Notification Banner -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-30 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <!-- Brand Title -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white shadow-md shadow-indigo-500/20 shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="font-bold text-base sm:text-lg tracking-tight leading-tight">Szlifuj swój angielski</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">Word &amp; Expression of the Day • Mailbox Archive</p>
+                </div>
+            </div>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2">
+                <button id="btn-browse-all" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition active:scale-95">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-indigo-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+                        <line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+                    </svg>
+                    <span>Browse Deck</span>
+                    <span id="total-badge" class="text-xs px-1.5 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-semibold">40</span>
+                </button>
+
+                <button id="btn-theme-toggle" type="button" aria-label="Toggle dark mode" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition active:scale-95">
+                    <!-- Sun Icon -->
+                    <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden dark:block text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 block dark:hidden text-slate-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 flex flex-col gap-6">
+
+        <!-- Filter Tabs & Deck Controls -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <!-- Category Filter Pills -->
+            <div id="filter-tabs" class="flex flex-wrap items-center gap-1.5 bg-slate-200/70 dark:bg-slate-900 p-1.5 rounded-2xl border border-slate-200/80 dark:border-slate-800">
+                <button data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 shadow-sm">
+                    All <span class="count-all ml-1 opacity-75">(40)</span>
+                </button>
+                <button data-filter="word" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                    Words <span class="count-word ml-1 opacity-75">(20)</span>
+                </button>
+                <button data-filter="expression" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                    Expressions <span class="count-expression ml-1 opacity-75">(20)</span>
+                </button>
+                <button data-filter="review" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                    <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                    Needs Review <span class="count-review ml-0.5 opacity-75">(0)</span>
+                </button>
+            </div>
+
+            <!-- Shuffle & Reset Progress -->
+            <div class="flex items-center gap-2 self-end md:self-auto">
+                <button id="btn-shuffle" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700 text-slate-700 dark:text-slate-200 shadow-sm transition active:scale-95">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-indigo-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>
+                    </svg>
+                    <span>Shuffle</span>
+                </button>
+                <button id="btn-reset-progress" type="button" title="Reset Mastery Progress" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-rose-300 dark:hover:border-rose-800 text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400 shadow-sm transition active:scale-95">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>
+                    </svg>
+                    <span class="hidden sm:inline">Reset</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mastery Progress Bar -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <div class="flex items-center justify-between text-xs sm:text-sm mb-2">
+                <div class="flex items-center gap-2 font-medium">
+                    <span class="text-slate-600 dark:text-slate-300">Overall Mastery:</span>
+                    <span id="mastery-stats" class="font-bold text-emerald-600 dark:text-emerald-400">0 / 40 Mastered (0%)</span>
+                </div>
+                <span id="deck-position" class="text-slate-500 dark:text-slate-400 font-semibold">Card 1 of 40</span>
+            </div>
+            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="mastery-bar" class="h-full bg-gradient-to-r from-indigo-500 via-violet-500 to-emerald-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Empty State (Shown if "Needs Review" filter has 0 cards) -->
+        <div id="empty-state" class="hidden flex-col items-center justify-center text-center bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-10 sm:p-14 shadow-sm min-h-[340px]">
+            <div class="w-16 h-16 rounded-2xl bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+            </div>
+            <h2 class="text-xl font-bold mb-2">No cards in "Needs Review"!</h2>
+            <p class="text-slate-500 dark:text-slate-400 max-w-md text-sm mb-6">
+                You currently have zero items marked for extra review. Switch back to <strong>All Cards</strong> or mark difficult cards with <em>"Still Learning"</em> while studying.
+            </p>
+            <button id="btn-back-to-all" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-md shadow-indigo-500/20 transition">
+                Return to All Cards
+            </button>
+        </div>
+
+        <!-- 3D Interactive Flashcard Stage -->
+        <div id="card-stage" class="perspective-1000 w-full">
+            <div id="flashcard" class="relative w-full min-h-[360px] sm:min-h-[400px] transform-style-3d card-transition cursor-pointer select-none">
+
+                <!-- FRONT FACE -->
+                <div class="backface-hidden absolute inset-0 w-full h-full bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none p-6 sm:p-10 flex flex-col justify-between">
+                    <!-- Top Row: Badges & Status -->
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span id="front-category-badge" class="px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-indigo-50 dark:bg-indigo-950/80 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900">
+                                Word of the Day
+                            </span>
+                            <span id="front-pos-badge" class="px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                                [noun]
+                            </span>
+                        </div>
+                        <div id="front-status-pill" class="hidden px-2.5 py-1 rounded-full text-xs font-semibold"></div>
+                    </div>
+
+                    <!-- Center: Main English Term & Audio Button -->
+                    <div class="flex flex-col items-center justify-center text-center my-auto py-4">
+                        <h2 id="front-term" class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-5 break-words max-w-full">
+                            goodbye
+                        </h2>
+                        <button id="btn-speak-term" type="button" aria-label="Listen to pronunciation" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 dark:hover:bg-indigo-900/70 text-indigo-600 dark:text-indigo-300 font-medium text-sm transition active:scale-95 border border-indigo-100 dark:border-indigo-800/60">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 group-hover:scale-110 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                            </svg>
+                            <span>Pronounce</span>
+                        </button>
+                    </div>
+
+                    <!-- Bottom Hint -->
+                    <div class="flex items-center justify-center text-xs text-slate-400 dark:text-slate-500 gap-1.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/>
+                        </svg>
+                        <span>Tap the card<span class="hidden sm:inline"> or press <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono text-[11px]">Space</kbd></span> to reveal translation</span>
+                    </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="backface-hidden rotate-y-180 absolute inset-0 w-full h-full bg-white dark:bg-slate-900 rounded-3xl border-2 border-indigo-500/30 dark:border-indigo-500/40 shadow-xl shadow-indigo-500/5 dark:shadow-none p-6 sm:p-9 flex flex-col justify-between overflow-y-auto">
+                    <!-- Top Header: Term Reminder & Polish Translation -->
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <div class="flex items-center gap-2">
+                                <span id="back-term-small" class="text-sm font-bold text-indigo-600 dark:text-indigo-400">goodbye</span>
+                                <span id="back-pos-small" class="text-xs text-slate-400 dark:text-slate-500">[noun]</span>
+                            </div>
+                            <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-400 border border-emerald-200/70 dark:border-emerald-800/60">
+                                Polish Translation
+                            </span>
+                        </div>
+
+                        <h3 id="back-polish" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white leading-snug mb-4">
+                            do widzenia
+                        </h3>
+
+                        <!-- English Definition Box -->
+                        <div class="mb-4">
+                            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1">English Definition</p>
+                            <p id="back-definition" class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+                                used when you are leaving someone or when someone else is leaving
+                            </p>
+                        </div>
+
+                        <!-- Example Sentence Box -->
+                        <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-700/70">
+                            <div class="flex items-center justify-between gap-2 mb-1.5">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-400">Example in Context</span>
+                                <button id="btn-speak-example" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-slate-700 hover:bg-indigo-50 dark:hover:bg-indigo-900/60 text-indigo-600 dark:text-indigo-300 border border-slate-200 dark:border-slate-600 transition active:scale-95">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                                    </svg>
+                                    <span>Listen</span>
+                                </button>
+                            </div>
+                            <p id="back-example" class="text-sm sm:text-base text-slate-800 dark:text-slate-200 italic leading-relaxed">
+                                "It's time to say goodbye! Thank you for being with us."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Self-Assessment Rating Controls -->
+                    <div class="pt-4 mt-4 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5" onclick="event.stopPropagation()">
+                        <span class="text-xs text-slate-400 dark:text-slate-500 hidden sm:inline">Rate your recall:</span>
+                        <div class="grid grid-cols-2 gap-2.5 w-full sm:w-auto">
+                            <button id="btn-rate-learning" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/70 transition active:scale-95">
+                                <span>Still Learning</span>
+                                <kbd class="hidden md:inline px-1.5 py-0.5 text-[10px] rounded bg-amber-200/60 dark:bg-amber-900 font-mono">1</kbd>
+                            </button>
+                            <button id="btn-rate-mastered" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm shadow-emerald-600/20 transition active:scale-95">
+                                <span>Mastered</span>
+                                <kbd class="hidden md:inline px-1.5 py-0.5 text-[10px] rounded bg-emerald-700 font-mono">2</kbd>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom Navigation Controls -->
+        <div id="nav-controls" class="flex items-center justify-between gap-4">
+            <button id="btn-prev" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700 text-slate-700 dark:text-slate-200 font-semibold text-sm shadow-sm transition active:scale-95">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m15 18-6-6 6-6"/>
+                </svg>
+                <span>Previous</span>
+            </button>
+
+            <button id="btn-flip" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-md shadow-indigo-500/20 transition active:scale-95">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/>
+                </svg>
+                <span>Flip Card</span>
+            </button>
+
+            <button id="btn-next" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700 text-slate-700 dark:text-slate-200 font-semibold text-sm shadow-sm transition active:scale-95">
+                <span>Next</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m9 18 6-6-6-6"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Keyboard Shortcuts Footer Legend -->
+        <div class="hidden sm:flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400 dark:text-slate-500 pt-1">
+            <span class="flex items-center gap-1.5"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">Space</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">Enter</kbd> Flip</span>
+            <span class="flex items-center gap-1.5"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">←</kbd> <kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">→</kbd> Navigate</span>
+            <span class="flex items-center gap-1.5"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">1</kbd> Still Learning</span>
+            <span class="flex items-center gap-1.5"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">2</kbd> Mastered</span>
+            <span class="flex items-center gap-1.5"><kbd class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono">S</kbd> Pronounce</span>
+        </div>
+
+    </main>
+
+    <!-- Browse All / Search / Add Custom Card Modal -->
+    <div id="browse-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-3xl max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+            <!-- Modal Header -->
+            <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-lg font-bold">Full Vocabulary &amp; Expression Deck</h2>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Search any English word, Polish meaning, or add a custom card</p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="btn-toggle-add-form" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition">
+                        <span>+ Add Card</span>
+                    </button>
+                    <button id="btn-close-modal" type="button" aria-label="Close modal" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Add Custom Card Collapsible Form -->
+            <form id="add-card-form" class="hidden px-6 py-4 bg-indigo-50/60 dark:bg-indigo-950/30 border-b border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input type="text" id="new-term" required placeholder="English word or expression *" class="px-3.5 py-2 rounded-xl text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <div class="grid grid-cols-2 gap-2">
+                    <select id="new-category" class="px-3 py-2 rounded-xl text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <option value="word">Word of the Day</option>
+                        <option value="expression">Expression of the Day</option>
+                    </select>
+                    <input type="text" id="new-pos" placeholder="e.g. [noun] or [expression]" value="[noun]" class="px-3 py-2 rounded-xl text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                </div>
+                <input type="text" id="new-polish" required placeholder="Polish translation *" class="px-3.5 py-2 rounded-xl text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <input type="text" id="new-definition" required placeholder="English definition *" class="px-3.5 py-2 rounded-xl text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <input type="text" id="new-example" required placeholder="Example sentence *" class="sm:col-span-2 px-3.5 py-2 rounded-xl text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <div class="sm:col-span-2 flex justify-end gap-2">
+                    <button type="button" id="btn-cancel-add" class="px-4 py-1.5 rounded-xl text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800">Cancel</button>
+                    <button type="submit" class="px-4 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white">Save to Deck</button>
+                </div>
+            </form>
+
+            <!-- Search Bar -->
+            <div class="px-6 py-3 border-b border-slate-100 dark:border-slate-800">
+                <div class="relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    <input id="modal-search" type="text" placeholder="Search English, Polish, definition, or status..." class="w-full pl-10 pr-4 py-2 rounded-xl text-sm bg-slate-100 dark:bg-slate-800/80 border border-transparent focus:border-indigo-500 focus:bg-white dark:focus:bg-slate-800 focus:outline-none transition">
+                </div>
+            </div>
+
+            <!-- Scrollable List of All Cards -->
+            <div id="modal-card-list" class="flex-1 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800 px-6">
+                <!-- Dynamically Populated -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * Complete dataset of 40 items extracted from the user's
+         * "Szlifuj swój angielski" (Word & Expression of the Day) emails.
+         */
+        const INITIAL_CARDS = [
+            // WORDS OF THE DAY (1 - 20)
+            { id: 1, category: 'word', term: 'goodbye', pos: '[noun]', definition: 'used when you are leaving someone or when someone else is leaving', example: "It's time to say goodbye! Thank you for being with us. Keep learning English :).", polish: 'do widzenia' },
+            { id: 2, category: 'word', term: 'pleasure', pos: '[noun]', definition: 'a state of feeling or being happy or satisfied', example: 'I had the pleasure of writing Words of the Day for several years.', polish: 'przyjemność' },
+            { id: 3, category: 'word', term: 'misjudgement', pos: '[noun]', definition: 'an unfair or wrong opinion about somebody or something', example: 'The government was accused of a serious foreign policy misjudgement.', polish: 'zły osąd, nietrafna opinia, błędna opinia' },
+            { id: 4, category: 'word', term: 'farewell', pos: '[noun]', definition: 'the act of saying goodbye to somebody', example: 'Is this farewell or will we receive our e-mails with Word of The Day again?', polish: 'pożegnanie' },
+            { id: 5, category: 'word', term: 'to clone', pos: '[verb]', definition: 'to create a clone of a plant or animal', example: 'Dolly the sheep was successfully cloned in 1996.', polish: 'klonować' },
+            { id: 6, category: 'word', term: 'round', pos: '[noun]', definition: 'a stage in a competition or sports event', example: 'Emmanuel Macron and Marine Le Pen will face each other in a second round of the French presidential election.', polish: 'runda, tura' },
+            { id: 7, category: 'word', term: 'to rebrand', pos: '[verb]', definition: 'to change the way that an organization, company or product is seen by the public', example: 'He showed us how to rebrand our organization in ten easy stages.', polish: 'przemianować się, zmienić markę' },
+            { id: 8, category: 'word', term: 'fortune', pos: '[noun]', definition: 'a large amount of money', example: 'She inherited a fortune from her famous grandfather.', polish: 'majątek, fortuna' },
+            { id: 9, category: 'word', term: 'impertinent', pos: '[adjective]', definition: 'rude and not showing respect for somebody who is older or in a higher position than you', example: 'He kept asking impertinent questions which she refused to answer.', polish: 'bezczelny, impertynencki, zuchwały' },
+            { id: 10, category: 'word', term: 'to squawk', pos: '[verb]', definition: '(of birds) to make a loud sharp sound', example: 'The parrot began to squawk when I came in the room.', polish: 'skrzeczeć' },
+            { id: 11, category: 'word', term: 'egregious', pos: '[adjective]', definition: 'extremely bad', example: 'The article contains a number of egregious errors.', polish: 'wierutny, skandaliczny, jawny, rażący' },
+            { id: 12, category: 'word', term: 'repentant', pos: '[adjective]', definition: 'feeling sorry for something wrong that you have done', example: 'She tried to show how deeply repentant she was.', polish: 'skruszony' },
+            { id: 13, category: 'word', term: 'undocumented', pos: '[adjective]', definition: 'not having the necessary documents, especially permission to live and work in a foreign country legally', example: 'Most undocumented immigrants come to the United States because of work opportunities.', polish: 'bez dokumentów' },
+            { id: 14, category: 'word', term: 'bankable', pos: '[adjective]', definition: 'likely to make money for somebody', example: "The last movie's success made him one of the world's most bankable stars.", polish: 'kasowy' },
+            { id: 15, category: 'word', term: 'unusual', pos: '[adjective]', definition: 'different from what is usual or normal', example: 'There was nothing unusual about his physical appearance.', polish: 'niezwykły, nietypowy' },
+            { id: 16, category: 'word', term: 'uncluttered', pos: '[adjective]', definition: 'not having too many objects in it and looking tidy', example: 'Keep your desk clean and uncluttered.', polish: 'niezagracony' },
+            { id: 17, category: 'word', term: 'bunker', pos: '[noun]', definition: 'a shelter, usually underground, that has strong walls to protect the people inside it from bullets or bombs', example: "There was a curfew and we weren't allowed to leave the bunker.", polish: 'bunkier' },
+            { id: 18, category: 'word', term: 'tactic', pos: '[noun]', definition: 'the particular method you use to achieve something', example: 'The coach was criticized for his aggressive tactics.', polish: 'taktyka' },
+            { id: 19, category: 'word', term: 'dough', pos: '[noun]', definition: 'a mixture of flour, water etc. that is made into bread and pastry', example: 'Leave the dough for two hours to rise.', polish: 'ciasto (przed upieczeniem)' },
+            { id: 20, category: 'word', term: 'resigned', pos: '[adjective]', definition: 'accepting that something you do not like will happen because you cannot change it', example: '"Go with him," she said with a resigned look in her eyes.', polish: 'zrezygnowany' },
+
+            // EXPRESSIONS OF THE DAY (21 - 40)
+            { id: 21, category: 'expression', term: 'cry about', pos: '[expression]', definition: 'to weep or complain over something', example: 'We may be back one day. There is nothing to cry about.', polish: 'płakać nad czymś' },
+            { id: 22, category: 'expression', term: 'amazed by', pos: '[expression]', definition: 'greatly surprised or impressed by something', example: 'We were all amazed by her generosity.', polish: 'zdumiony, zaskoczony czymś' },
+            { id: 23, category: 'expression', term: 'erase from', pos: '[expression]', definition: 'to remove or wipe out from something', example: 'These events have been virtually erased from the history book.', polish: 'wymazać z, usunąć z' },
+            { id: 24, category: 'expression', term: 'for short', pos: '[expression]', definition: 'as an abbreviation or nickname', example: 'His name is Maximilian but everyone calls him Max for short.', polish: 'w skrócie' },
+            { id: 25, category: 'expression', term: 'outcry over', pos: '[expression]', definition: 'a strong public protest or reaction against something', example: 'There will be a widespread outcry over the lack of Word of the Day in your mailbox.', polish: 'ostry sprzeciw, protest' },
+            { id: 26, category: 'expression', term: 'under escort', pos: '[expression]', definition: 'accompanied by guards or police for protection or to prevent escape', example: 'The prisoners were taken to court under police escort.', polish: 'pod eskortą' },
+            { id: 27, category: 'expression', term: 'revolution in', pos: '[expression]', definition: 'a dramatic and wide-reaching change in conditions, attitudes, or operation', example: 'Ready for a revolution in your life? You will soon stop receiving e-mails with Word of the Day.', polish: 'rewolucja w czymś' },
+            { id: 28, category: 'expression', term: 'stench of', pos: '[expression]', definition: 'a strong and very unpleasant smell of something', example: 'The stench of rotting meat filled the hut.', polish: 'odór czegoś, smród' },
+            { id: 29, category: 'expression', term: 'provision against', pos: '[expression]', definition: 'preparations or measures taken to deal with a possible future problem', example: 'We made all kinds of provisions against bad weather.', polish: 'zabezpieczenie na wypadek czegoś' },
+            { id: 30, category: 'expression', term: 'referendum on', pos: '[expression]', definition: 'a general vote by the electorate on a single political question', example: 'In 2016, the government held a referendum on whether the UK should remain a member of the European Union.', polish: 'referendum' },
+            { id: 31, category: 'expression', term: 'conducive to', pos: '[expression]', definition: 'making a certain situation or outcome likely or possible', example: 'Not all schools provide environments that are conducive to learning.', polish: 'przyczyniający się, sprzyjający' },
+            { id: 32, category: 'expression', term: 'flavour of', pos: '[expression]', definition: 'the distinctive taste or quality of something', example: 'Enjoy the flavour of fresh bread.', polish: 'smak czegoś' },
+            { id: 33, category: 'expression', term: 'distance from', pos: '[expression]', definition: 'the amount of space between two points or things', example: 'The house is only a very short distance from the ocean.', polish: 'odległość od czegoś, dystans' },
+            { id: 34, category: 'expression', term: 'scoff at', pos: '[expression]', definition: 'to speak to someone or about something in a scornfully derisive or mocking way', example: 'He scoffed at our attempts to climb the mountain.', polish: 'szydzić, drwić, wyśmiewać' },
+            { id: 35, category: 'expression', term: 'angered by', pos: '[expression]', definition: 'made angry or annoyed by something', example: 'Kate was angered by their lack of concern.', polish: 'rozgniewany przez coś' },
+            { id: 36, category: 'expression', term: 'measure against', pos: '[expression]', definition: 'an action taken to prevent or deal with something undesirable', example: 'We are demanding harsher measures against racism.', polish: 'środek przeciwko czemuś' },
+            { id: 37, category: 'expression', term: 'battle against', pos: '[expression]', definition: 'a sustained struggle or effort against something', example: "India's battle against tuberculosis has suffered a huge setback during the pandemic.", polish: 'walka przeciwko czemuś/komuś' },
+            { id: 38, category: 'expression', term: 'rivalry between', pos: '[expression]', definition: 'competition for the same objective or for superiority in the same field', example: 'There is friendly rivalry between the two handball teams.', polish: 'rywalizacja pomiędzy kimś' },
+            { id: 39, category: 'expression', term: 'embargo on', pos: '[expression]', definition: 'an official ban on trade or other commercial activity', example: 'The EU is weighing the possibility of imposing an embargo on Russian oil as part of its set of sanctions against Russia.', polish: 'embargo na coś, zakaz' },
+            { id: 40, category: 'expression', term: 'with pity', pos: '[expression]', definition: "feeling sorrow and compassion for someone's misfortune", example: 'When I entered the classroom, my classmates looked at me with pity in their eyes.', polish: 'z politowaniem, ze współczuciem' }
+        ];
+
+        // Storage Keys
+        const STORAGE_DECK_KEY = 'szlifuj_angielski_deck_v1';
+        const STORAGE_STATUS_KEY = 'szlifuj_angielski_status_v1';
+        const STORAGE_THEME_KEY = 'szlifuj_angielski_theme_v1';
+
+        // Application State
+        let allCards = [];
+        let cardStatuses = {}; // { [id]: 'mastered' | 'learning' }
+        let currentFilter = 'all'; // 'all' | 'word' | 'expression' | 'review'
+        let activeDeck = [];
+        let currentIndex = 0;
+        let isFlipped = false;
+
+        // DOM References
+        const flashcardEl = document.getElementById('flashcard');
+        const cardStageEl = document.getElementById('card-stage');
+        const navControlsEl = document.getElementById('nav-controls');
+        const emptyStateEl = document.getElementById('empty-state');
+
+        /**
+         * Initialize state from localStorage or defaults
+         */
+        function initApp() {
+            try {
+                const savedDeck = localStorage.getItem(STORAGE_DECK_KEY);
+                allCards = savedDeck ? JSON.parse(savedDeck) : [...INITIAL_CARDS];
+                const savedStatuses = localStorage.getItem(STORAGE_STATUS_KEY);
+                cardStatuses = savedStatuses ? JSON.parse(savedStatuses) : {};
+            } catch (err) {
+                console.error('Failed to read localStorage:', err);
+                allCards = [...INITIAL_CARDS];
+                cardStatuses = {};
+            }
+
+            // Theme initialization
+            const savedTheme = localStorage.getItem(STORAGE_THEME_KEY);
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            }
+
+            applyFilter('all', false);
+            updateCountsAndProgress();
+            bindEvents();
+        }
+
+        /**
+         * Persist deck & statuses safely
+         */
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_DECK_KEY, JSON.stringify(allCards));
+                localStorage.setItem(STORAGE_STATUS_KEY, JSON.stringify(cardStatuses));
+            } catch (err) {
+                console.warn('Unable to save progress to localStorage:', err);
+            }
+        }
+
+        /**
+         * Show a non-intrusive toast message
+         */
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const colors = {
+                info: 'bg-slate-900 dark:bg-slate-800 text-white border-slate-700',
+                success: 'bg-emerald-600 text-white border-emerald-500',
+                warning: 'bg-amber-600 text-white border-amber-500'
+            };
+            toast.className = `px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium shadow-lg border transition-all duration-300 transform translate-y-2 opacity-0 ${colors[type] || colors.info}`;
+            toast.textContent = message;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-2', 'opacity-0');
+            });
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 2400);
+        }
+
+        /**
+         * Filter the deck by category or review status
+         */
+        function applyFilter(filter, keepOrder = false) {
+            currentFilter = filter;
+
+            // Update filter tab button styling
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                const isActive = btn.dataset.filter === filter;
+                if (isActive) {
+                    btn.className = 'filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 shadow-sm flex items-center gap-1';
+                } else {
+                    btn.className = 'filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white flex items-center gap-1';
+                }
+            });
+
+            let filtered = [];
+            if (filter === 'all') {
+                filtered = [...allCards];
+            } else if (filter === 'word') {
+                filtered = allCards.filter(c => c.category === 'word');
+            } else if (filter === 'expression') {
+                filtered = allCards.filter(c => c.category === 'expression');
+            } else if (filter === 'review') {
+                filtered = allCards.filter(c => cardStatuses[c.id] === 'learning');
+            }
+
+            activeDeck = filtered;
+            if (!keepOrder) {
+                currentIndex = 0;
+            } else if (currentIndex >= activeDeck.length) {
+                currentIndex = Math.max(0, activeDeck.length - 1);
+            }
+
+            setFlip(false, true);
+            renderCurrentCard();
+            updateCountsAndProgress();
+        }
+
+        /**
+         * Highlights the target word/expression inside the example sentence
+         */
+        function formatHighlightedExample(example, term) {
+            const cleanTerm = term.replace(/^to\s+/i, '').trim();
+            // Escape regex characters
+            const escaped = cleanTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            // Match word or close inflected forms (e.g. cloned, tactics, etc.)
+            const regex = new RegExp(`(${escaped}[a-zA-Z]*)`, 'gi');
+            return example.replace(
+                regex,
+                '<mark class="bg-indigo-100 dark:bg-indigo-900/80 text-indigo-800 dark:text-indigo-200 font-semibold px-1.5 py-0.5 rounded-md not-italic">$1</mark>'
+            );
+        }
+
+        /**
+         * Render the currently selected flashcard
+         */
+        function renderCurrentCard() {
+            if (activeDeck.length === 0) {
+                cardStageEl.classList.add('hidden');
+                navControlsEl.classList.add('hidden');
+                emptyStateEl.classList.remove('hidden');
+                emptyStateEl.classList.add('flex');
+                document.getElementById('deck-position').textContent = '0 of 0';
+                return;
+            }
+
+            emptyStateEl.classList.add('hidden');
+            emptyStateEl.classList.remove('flex');
+            cardStageEl.classList.remove('hidden');
+            navControlsEl.classList.remove('hidden');
+
+            const card = activeDeck[currentIndex];
+            const status = cardStatuses[card.id];
+
+            // Front Face
+            const catBadge = document.getElementById('front-category-badge');
+            if (card.category === 'word') {
+                catBadge.textContent = 'Word of the Day';
+                catBadge.className = 'px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-indigo-50 dark:bg-indigo-950/80 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900';
+            } else {
+                catBadge.textContent = 'Expression of the Day';
+                catBadge.className = 'px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-violet-50 dark:bg-violet-950/80 text-violet-600 dark:text-violet-400 border border-violet-100 dark:border-violet-900';
+            }
+
+            document.getElementById('front-pos-badge').textContent = card.pos;
+            document.getElementById('front-term').textContent = card.term;
+
+            // Status Pill on Front
+            const statusPill = document.getElementById('front-status-pill');
+            if (status === 'mastered') {
+                statusPill.textContent = '✓ Mastered';
+                statusPill.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800';
+                statusPill.classList.remove('hidden');
+            } else if (status === 'learning') {
+                statusPill.textContent = '• Still Learning';
+                statusPill.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 dark:bg-amber-950/80 text-amber-600 dark:text-amber-400 border border-amber-200 dark:border-amber-800';
+                statusPill.classList.remove('hidden');
+            } else {
+                statusPill.classList.add('hidden');
+            }
+
+            // Back Face
+            document.getElementById('back-term-small').textContent = card.term;
+            document.getElementById('back-pos-small').textContent = card.pos;
+            document.getElementById('back-polish').textContent = card.polish;
+            document.getElementById('back-definition').textContent = card.definition;
+            document.getElementById('back-example').innerHTML = `"${formatHighlightedExample(card.example, card.term)}"`;
+
+            // Position Counter
+            document.getElementById('deck-position').textContent = `Card ${currentIndex + 1} of ${activeDeck.length}`;
+        }
+
+        /**
+         * Update filter counts and overall mastery progress bar
+         */
+        function updateCountsAndProgress() {
+            const total = allCards.length;
+            const wordsCount = allCards.filter(c => c.category === 'word').length;
+            const exprCount = allCards.filter(c => c.category === 'expression').length;
+            const reviewCount = allCards.filter(c => cardStatuses[c.id] === 'learning').length;
+            const masteredCount = allCards.filter(c => cardStatuses[c.id] === 'mastered').length;
+
+            document.getElementById('total-badge').textContent = total;
+            document.querySelector('.count-all').textContent = `(${total})`;
+            document.querySelector('.count-word').textContent = `(${wordsCount})`;
+            document.querySelector('.count-expression').textContent = `(${exprCount})`;
+            document.querySelector('.count-review').textContent = `(${reviewCount})`;
+
+            const pct = total > 0 ? Math.round((masteredCount / total) * 100) : 0;
+            document.getElementById('mastery-stats').textContent = `${masteredCount} / ${total} Mastered (${pct}%)`;
+            document.getElementById('mastery-bar').style.width = `${pct}%`;
+        }
+
+        /**
+         * Flip card front/back
+         */
+        function setFlip(flipped, instant = false) {
+            isFlipped = flipped;
+            if (instant) {
+                flashcardEl.classList.remove('card-transition');
+            }
+            if (isFlipped) {
+                flashcardEl.classList.add('rotate-y-180');
+            } else {
+                flashcardEl.classList.remove('rotate-y-180');
+            }
+            if (instant) {
+                void flashcardEl.offsetWidth; // force reflow
+                flashcardEl.classList.add('card-transition');
+            }
+        }
+
+        /**
+         * Navigate to next/previous card
+         */
+        function nextCard() {
+            if (activeDeck.length === 0) return;
+            window.speechSynthesis?.cancel();
+            currentIndex = (currentIndex + 1) % activeDeck.length;
+            setFlip(false, true);
+            renderCurrentCard();
+        }
+
+        function prevCard() {
+            if (activeDeck.length === 0) return;
+            window.speechSynthesis?.cancel();
+            currentIndex = (currentIndex - 1 + activeDeck.length) % activeDeck.length;
+            setFlip(false, true);
+            renderCurrentCard();
+        }
+
+        /**
+         * Rate current card as 'learning' or 'mastered'
+         */
+        function rateCurrentCard(rating) {
+            if (activeDeck.length === 0) return;
+            const card = activeDeck[currentIndex];
+            cardStatuses[card.id] = rating;
+            saveState();
+            updateCountsAndProgress();
+
+            if (rating === 'mastered') {
+                showToast(`Marked "${card.term}" as Mastered!`, 'success');
+            } else {
+                showToast(`Added "${card.term}" to Needs Review`, 'warning');
+            }
+
+            // If viewing "Needs Review" and marked as Mastered, remove it smoothly from active view
+            if (currentFilter === 'review' && rating === 'mastered') {
+                applyFilter('review', true);
+            } else {
+                nextCard();
+            }
+        }
+
+        /**
+         * Fisher-Yates Shuffle on active deck
+         */
+        function shuffleDeck() {
+            if (activeDeck.length <= 1) return;
+            for (let i = activeDeck.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [activeDeck[i], activeDeck[j]] = [activeDeck[j], activeDeck[i]];
+            }
+            currentIndex = 0;
+            setFlip(false, true);
+            renderCurrentCard();
+            showToast('Deck shuffled!', 'info');
+        }
+
+        /**
+         * Web Speech API Text-to-Speech helper
+         */
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) {
+                showToast('Speech synthesis is not supported in this browser.', 'warning');
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-GB';
+            utterance.rate = 0.95;
+
+            // Prefer natural English voice if available
+            const voices = window.speechSynthesis.getVoices();
+            const preferredVoice =
+                voices.find(v => v.lang === 'en-GB' && v.name.includes('Google')) ||
+                voices.find(v => v.lang.startsWith('en-'));
+            if (preferredVoice) {
+                utterance.voice = preferredVoice;
+            }
+            window.speechSynthesis.speak(utterance);
+        }
+
+        /**
+         * Render all cards inside the Browse Modal
+         */
+        function renderModalList(searchQuery = '') {
+            const listEl = document.getElementById('modal-card-list');
+            const q = searchQuery.trim().toLowerCase();
+
+            const matches = allCards.filter(c => {
+                const statusLabel = cardStatuses[c.id] === 'mastered' ? 'mastered' : cardStatuses[c.id] === 'learning' ? 'needs review learning' : 'unrated';
+                return (
+                    c.term.toLowerCase().includes(q) ||
+                    c.polish.toLowerCase().includes(q) ||
+                    c.definition.toLowerCase().includes(q) ||
+                    statusLabel.includes(q)
+                );
+            });
+
+            if (matches.length === 0) {
+                listEl.innerHTML = `<div class="py-12 text-center text-sm text-slate-500">No flashcards matching "${searchQuery}"</div>`;
+                return;
+            }
+
+            listEl.innerHTML = matches.map(card => {
+                const status = cardStatuses[card.id];
+                const badge = status === 'mastered'
+                    ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400">Mastered</span>'
+                    : status === 'learning'
+                    ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-400">Needs Review</span>'
+                    : '<span class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-500">New</span>';
+
+                return `
+                    <div class="py-3.5 flex items-center justify-between gap-4 hover:bg-slate-50 dark:hover:bg-slate-800/40 -mx-2 px-2 rounded-xl transition">
+                        <div class="min-w-0 flex-1">
+                            <div class="flex items-center gap-2 flex-wrap mb-0.5">
+                                <span class="font-bold text-slate-900 dark:text-white text-sm">${card.term}</span>
+                                <span class="text-xs text-slate-400">${card.pos}</span>
+                                ${badge}
+                            </div>
+                            <p class="text-xs sm:text-sm font-medium text-indigo-600 dark:text-indigo-400">${card.polish}</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">${card.definition}</p>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <button type="button" onclick="speakText('${card.term.replace(/'/g, "\\'")}')" title="Pronounce" class="p-2 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950 text-slate-500 hover:text-indigo-600 transition">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                                </svg>
+                            </button>
+                            <button type="button" onclick="jumpToCard(${card.id})" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-indigo-600 dark:bg-slate-800 dark:hover:bg-indigo-600 text-slate-700 hover:text-white dark:text-slate-200 transition">
+                                Study
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Jump directly to a specific card from the Browse Modal
+         */
+        window.jumpToCard = function(id) {
+            closeBrowseModal();
+            applyFilter('all', false);
+            const idx = activeDeck.findIndex(c => c.id === id);
+            if (idx !== -1) {
+                currentIndex = idx;
+                setFlip(false, true);
+                renderCurrentCard();
+            }
+        };
+
+        function openBrowseModal() {
+            const modal = document.getElementById('browse-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.getElementById('modal-search').value = '';
+            renderModalList('');
+        }
+
+        function closeBrowseModal() {
+            const modal = document.getElementById('browse-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        /**
+         * Bind all UI & Keyboard events
+         */
+        function bindEvents() {
+            // Card Flip on click
+            flashcardEl.addEventListener('click', () => setFlip(!isFlipped));
+            document.getElementById('btn-flip').addEventListener('click', () => setFlip(!isFlipped));
+
+            // Audio Pronunciation Buttons (prevent card flip propagation)
+            document.getElementById('btn-speak-term').addEventListener('click', (e) => {
+                e.stopPropagation();
+                if (activeDeck[currentIndex]) speakText(activeDeck[currentIndex].term);
+            });
+            document.getElementById('btn-speak-example').addEventListener('click', (e) => {
+                e.stopPropagation();
+                if (activeDeck[currentIndex]) speakText(activeDeck[currentIndex].example);
+            });
+
+            // Navigation
+            document.getElementById('btn-next').addEventListener('click', nextCard);
+            document.getElementById('btn-prev').addEventListener('click', prevCard);
+
+            // Rating buttons
+            document.getElementById('btn-rate-learning').addEventListener('click', () => rateCurrentCard('learning'));
+            document.getElementById('btn-rate-mastered').addEventListener('click', () => rateCurrentCard('mastered'));
+
+            // Filter tabs
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => applyFilter(btn.dataset.filter, false));
+            });
+            document.getElementById('btn-back-to-all').addEventListener('click', () => applyFilter('all', false));
+
+            // Shuffle & Reset Progress
+            document.getElementById('btn-shuffle').addEventListener('click', shuffleDeck);
+            document.getElementById('btn-reset-progress').addEventListener('click', () => {
+                cardStatuses = {};
+                saveState();
+                applyFilter(currentFilter, true);
+                showToast('Mastery progress cleared.', 'info');
+            });
+
+            // Dark/Light Theme Toggle
+            document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+                const isDark = document.documentElement.classList.toggle('dark');
+                localStorage.setItem(STORAGE_THEME_KEY, isDark ? 'dark' : 'light');
+            });
+
+            // Browse Modal Controls
+            document.getElementById('btn-browse-all').addEventListener('click', openBrowseModal);
+            document.getElementById('btn-close-modal').addEventListener('click', closeBrowseModal);
+            document.getElementById('browse-modal').addEventListener('click', (e) => {
+                if (e.target.id === 'browse-modal') closeBrowseModal();
+            });
+            document.getElementById('modal-search').addEventListener('input', (e) => {
+                renderModalList(e.target.value);
+            });
+
+            // Add Custom Card Form
+            const addForm = document.getElementById('add-card-form');
+            document.getElementById('btn-toggle-add-form').addEventListener('click', () => {
+                addForm.classList.toggle('hidden');
+            });
+            document.getElementById('btn-cancel-add').addEventListener('click', () => {
+                addForm.classList.add('hidden');
+                addForm.reset();
+            });
+            addForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const term = document.getElementById('new-term').value.trim();
+                const category = document.getElementById('new-category').value;
+                const pos = document.getElementById('new-pos').value.trim() || (category === 'word' ? '[noun]' : '[expression]');
+                const polish = document.getElementById('new-polish').value.trim();
+                const definition = document.getElementById('new-definition').value.trim();
+                const example = document.getElementById('new-example').value.trim();
+
+                if (!term || !polish || !definition || !example) return;
+
+                const newCard = {
+                    id: Date.now(),
+                    category,
+                    term,
+                    pos: pos.startsWith('[') ? pos : `[${pos}]`,
+                    definition,
+                    example,
+                    polish
+                };
+
+                allCards.unshift(newCard);
+                saveState();
+                addForm.reset();
+                addForm.classList.add('hidden');
+                applyFilter(currentFilter, false);
+                renderModalList(document.getElementById('modal-search').value);
+                showToast(`Added "${term}" to deck!`, 'success');
+            });
+
+            // Touch Swipe Support on Flashcard Stage
+            let touchStartX = 0;
+            cardStageEl.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+            cardStageEl.addEventListener('touchend', (e) => {
+                const diffX = e.changedTouches[0].screenX - touchStartX;
+                if (Math.abs(diffX) > 55) {
+                    if (diffX < 0) nextCard();
+                    else prevCard();
+                }
+            }, { passive: true });
+
+            // Keyboard Shortcuts
+            document.addEventListener('keydown', (e) => {
+                const modalOpen = !document.getElementById('browse-modal').classList.contains('hidden');
+                if (modalOpen) {
+                    if (e.key === 'Escape') closeBrowseModal();
+                    return;
+                }
+                if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+
+                if (e.code === 'Space' || e.key === 'Enter') {
+                    e.preventDefault();
+                    setFlip(!isFlipped);
+                } else if (e.key === 'ArrowRight') {
+                    nextCard();
+                } else if (e.key === 'ArrowLeft') {
+                    prevCard();
+                } else if (e.key === '1') {
+                    rateCurrentCard('learning');
+                } else if (e.key === '2') {
+                    rateCurrentCard('mastered');
+                } else if (e.key.toLowerCase() === 's') {
+                    if (activeDeck[currentIndex]) speakText(activeDeck[currentIndex].term);
+                }
+            });
+        }
+
+        // Start App
+        window.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>
